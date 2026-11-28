@@ -1,0 +1,43 @@
+{
+  "meta": {
+    "language": "fr_FR",
+    "name": "Français (exemple)",
+    "version": "1.0.0",
+    "min_cli": "4.0.0",
+    "max_cli": "4.9.9",
+    "fallback": "en_US",
+    "legal": "Outil d'apprentissage uniquement. Aucune commande n'est exécutée."
+  },
+  "ui": {
+    "工具完整词条": "Fiche complète de l'outil",
+    "分类": "Catégorie",
+    "别名": "Alias",
+    "关键词": "Mots-clés",
+    "常用参数": "Paramètres courants",
+    "典型命令": "Commandes typiques",
+    "速记要点": "Points clés",
+    "法律与风险提示": "Avertissement légal",
+    "已安装语言包": "Langues installées",
+    "当前语言": "Langue actuelle",
+    "安装外部包": "Installer un pack externe",
+    "语言包安装成功": "Pack de langue installé",
+    "应用": "Activer avec",
+    "语言包下载源已设为": "Source des packs définie",
+    "未配置语言包下载源": "Aucune source de packs configurée",
+    "语言包校验失败，拒绝安装": "Validation du pack échouée, installation refusée"
+  },
+  "categories": {
+    "信息收集": "Collecte d'informations",
+    "Web 应用攻击": "Attaques d'applications Web"
+  },
+  "tools": {
+    "nmap": {
+      "summary": "Outil de découverte réseau et d'audit de sécurité : découverte d'hôtes, scan de ports, version des services et détection du système d'exploitation.",
+      "params": {
+        "-sS": "Scan TCP SYN (semi-ouvert) : nécessite généralement les droits root.",
+        "-sV": "Détecte la version des services sur les ports ouverts.",
+        "-p": "Spécifie les ports ou la plage de ports à tester."
+      }
+    }
+  }
+}
