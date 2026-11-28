@@ -1,0 +1,15 @@
+{
+  "schema": "khelper-langpack-manifest/1",
+  "generated_by": "tools/build_manifest.py",
+  "note": "Pure JSON language packs only. No executable code.",
+  "packs": {
+    "fr_FR": {
+      "file": "packs/fr_FR.json",
+      "sha256": "d66b28105e342895dc1b545c7ea9af78078dd3b0fe12f966230ae89f1aabf187",
+      "name": "Français (exemple)",
+      "version": "1.0.0",
+      "min_cli": "4.0.0",
+      "max_cli": "4.9.9"
+    }
+  }
+}
